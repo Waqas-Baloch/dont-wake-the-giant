@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Don't wake the giant: colour run</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="A 3D colour runner. You are the colour of the treasure on top of your tower: smash what matches, dodge the rest, then escape through colour gates that unstack your tower in reverse.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@500;700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="colour.css">
+</head>
+<body>
+<canvas id="view" aria-label="Game view"></canvas>
+<div id="flash"></div><div id="danger"></div>
+
+<div id="hud" hidden>
+  <div class="left"><b id="where">Hallway</b><span id="dist">0 m in</span></div>
+  <div class="carry"><b id="carry">0</b><span id="chain"></span></div>
+  <div class="wake"><b id="mood">Asleep</b><i><u id="wake"></u></i></div>
+</div>
+<div id="plan" hidden><span>Way home</span><div id="pairs"></div></div>
+<p id="hint" role="status"></p>
+<button id="turn" hidden>Turn back</button>
+<button id="mute" aria-label="Mute sound" aria-pressed="false">Sound on</button>
+
+<section id="title" class="panel">
+  <h1>Don't wake the giant</h1>
+  <ul class="rules">
+    <li><i class="ic c0"></i>You are the colour on top of your tower.</li>
+    <li><i class="ic c1"></i>Smash what matches. Dodge the rest.</li>
+    <li><i class="ic c2"></i>On the way out, each gate takes your top piece. A match pays triple.</li>
+  </ul>
+  <button id="play" class="go">Sneak in</button>
+  <p class="keys" id="keys"></p>
+</section>
+
+<section id="end" class="panel" hidden>
+  <h2 id="endTitle"></h2>
+  <div class="sum" id="endSum"></div>
+  <p id="endWhy"></p>
+  <button id="again" class="go">Go again</button>
+  <p class="keys" id="endStats"></p>
+</section>
+
+<script src="../three.min.js"></script>
+<script src="../world.js"></script>
+<script src="course.js"></script>
+<script src="sound.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
