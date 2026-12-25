@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Don't wake the giant</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="A playable 3D runner prototype. You are a tiny thief running through a sleeping giant's home, stacking treasure on your head, then turning around and escaping along the same path with the giant's hand behind you. Drag to steer, lift to jump, swipe down to turn back. A push-your-luck twist on endless runner games such as Subway Surfers.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" aria-label="Game view"></canvas>
+<div id="danger"></div>
+
+<div id="hud" hidden>
+  <div class="left"><b id="where">Hallway</b><span id="dist">0 m in</span></div>
+  <div class="carry"><b id="carry">0</b><span>carrying</span></div>
+  <div class="wake"><b id="mood">Asleep</b><i><u id="wake"></u></i></div>
+</div>
+<p id="hint" role="status"></p>
+<button id="turn" hidden>Turn back</button>
+<button id="mute" aria-label="Mute sound" aria-pressed="false">Sound on</button>
+
+<section id="title" class="panel">
+  <h1>Don't wake the giant</h1>
+  <p>Run in. Pile up treasure. Get back out the door.<br>You only keep what you carry home.</p>
+  <button id="play" class="go">Sneak in</button>
+  <p class="keys" id="keys"></p>
+</section>
+
+<section id="end" class="panel" hidden>
+  <h2 id="endTitle"></h2>
+  <div class="sum" id="endSum"></div>
+  <p id="endWhy"></p>
+  <button id="again" class="go">Go again</button>
+  <p class="keys" id="endStats"></p>
+</section>
+
+<script src="three.min.js"></script>
+<script src="world.js"></script>
+<script src="sound.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
