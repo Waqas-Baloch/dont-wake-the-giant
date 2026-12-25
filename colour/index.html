@@ -6,12 +6,13 @@
 <meta name="robots" content="noindex">
 <meta name="description" content="A 3D colour runner. You are the colour of the treasure on top of your tower: smash what matches, dodge the rest, then escape through colour gates that unstack your tower in reverse.">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@500;700&display=swap">
 <link rel="stylesheet" href="../style.css">
-<link rel="stylesheet" href="colour.css">
+<link rel="stylesheet" href="colour.css?v=2">
 </head>
 <body>
 <canvas id="view" aria-label="Game view"></canvas>
+<div class="bar top"></div><div class="bar low"></div>
 <div id="flash"></div><div id="danger"></div>
 
 <div id="hud" hidden>
@@ -44,9 +45,11 @@
 </section>
 
 <script src="../three.min.js"></script>
-<script src="../world.js"></script>
-<script src="course.js"></script>
-<script src="sound.js"></script>
-<script src="game.js"></script>
+<script src="look.js?v=2"></script>
+<script src="props.js?v=2"></script>
+<script src="cast.js?v=2"></script>
+<script src="course.js?v=2"></script>
+<script src="sound.js?v=2"></script>
+<script src="game.js?v=2"></script>
 </body>
 </html>
